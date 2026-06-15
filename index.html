@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Praxon Meridian LLC — Global Import &amp; Export Solutions</title>
+  <meta name="description" content="Full-service global import and export trading house. Sourcing, freight, customs clearance and trade finance across 40+ countries. Based in Hyderabad, India.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
+  <style>
+    :root{--obsidian:#050707;--carbon:#0E1311;--graphite:#1A211E;--slate:#232B28;--emerald-deep:#0A3A2E;--emerald-mid:#15614A;--aura-emerald:#46F3A8;--aura-emerald-2:#7AFFC2;--aura-gold:#D4B886;--aura-gold-2:#E8D2A4;--bone:#F2EFE8;--smoke:#8B928E;--ash:#4A524E;--bg:var(--obsidian);--bg-elev-1:var(--carbon);--bg-elev-2:var(--graphite);--bg-glass:rgba(14,19,17,0.6);--fg-1:var(--bone);--fg-2:var(--smoke);--fg-3:var(--ash);--accent:var(--aura-emerald);--accent-soft:rgba(70,243,168,0.16);--accent-glow:rgba(70,243,168,0.35);--border:rgba(242,239,232,0.08);--border-strong:rgba(242,239,232,0.16);--border-accent:rgba(70,243,168,0.40);--font-display:'Cormorant Garamond','Bodoni Moda',Georgia,serif;--font-ui:'Geist',ui-sans-serif,system-ui,-apple-system,'Helvetica Neue',sans-serif;--font-mono:'Geist Mono',ui-monospace,'SF Mono',Menlo,monospace;--fs-hero:clamp(3.5rem,8vw,7.5rem);--fs-display:clamp(2.5rem,5vw,4.5rem);--fs-h2:clamp(1.5rem,2.6vw,2.25rem);--fs-body-lg:1.125rem;--fs-body:1rem;--fs-eyebrow:0.6875rem;--lh-tight:1.04;--lh-snug:1.15;--lh-normal:1.45;--lh-loose:1.6;--tracking-tight:-0.02em;--tracking-eyebrow:0.18em;--r-sm:8px;--r-md:12px;--r-lg:20px;--r-xl:28px;--r-pill:999px;--glow-soft:0 0 40px rgba(70,243,168,0.15);--glow-ring:0 0 0 1px rgba(70,243,168,0.20),0 0 40px rgba(70,243,168,0.15);--glow-strong:0 0 0 1px rgba(70,243,168,0.40),0 0 80px rgba(70,243,168,0.30);--inset-hl:inset 0 1px 0 rgba(242,239,232,0.06);--modal-lift:0 24px 60px rgba(0,0,0,0.6);--ease:cubic-bezier(0.2,0.8,0.2,1);--dur-micro:180ms;--dur-short:300ms;--dur-medium:600ms;--dur-long:1200ms;--container:1280px;--gutter:clamp(24px,4vw,64px);}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    html,body{background:var(--bg);color:var(--fg-1);font-family:var(--font-ui);font-size:var(--fs-body);line-height:var(--lh-normal);-webkit-font-smoothing:antialiased;}
+    body{overflow-x:hidden;}
+    ::selection{background:var(--accent);color:var(--obsidian);}
+    a{color:var(--fg-1);text-decoration:none;border-bottom:1px solid var(--border);transition:border-color var(--dur-short) var(--ease),color var(--dur-short) var(--ease);}
+    a:hover{color:var(--accent);border-color:var(--border-accent);}
+    ::-webkit-scrollbar{width:10px;}::-webkit-scrollbar-track{background:var(--bg);}::-webkit-scrollbar-thumb{background:var(--graphite);border-radius:999px;}
+    .wrap{max-width:var(--container);margin:0 auto;padding-inline:var(--gutter);}
+    section{padding-block:clamp(80px,12vw,168px);}
+    main,nav,footer{position:relative;z-index:2;}
+    /* ambient */
+    .field{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+    .field .bloom{position:absolute;width:64vw;height:64vw;border-radius:999px;background:radial-gradient(circle at 50% 50%,rgba(70,243,168,0.22),rgba(70,243,168,0) 60%);filter:blur(120px);top:-18vw;right:-10vw;animation:drift 16s var(--ease) infinite alternate;}
+    .field .bloom.gold{background:radial-gradient(circle at 50% 50%,rgba(212,184,134,0.12),rgba(212,184,134,0) 60%);top:auto;bottom:-24vw;left:-12vw;right:auto;width:52vw;height:52vw;animation-duration:22s;}
+    @keyframes drift{from{transform:translate3d(0,0,0) scale(1);}to{transform:translate3d(-6vw,5vw,0) scale(1.12);}}
+    .grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:0.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+    /* nav */
+    .nav-shell{position:fixed;top:18px;left:0;right:0;z-index:50;display:flex;justify-content:center;padding-inline:16px;}
+    .nav{display:flex;align-items:center;gap:clamp(12px,2vw,28px);background:var(--bg-glass);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid var(--border);border-radius:var(--r-pill);padding:10px 12px 10px 22px;box-shadow:var(--inset-hl),0 12px 40px rgba(0,0,0,0.45);max-width:100%;}
+    .brand{display:flex;align-items:baseline;gap:9px;white-space:nowrap;margin-right:4px;border:0!important;}
+    .brand .mark{font-family:var(--font-display);font-style:italic;font-weight:500;font-size:1.26rem;letter-spacing:0.01em;color:var(--fg-1);white-space:nowrap;}
+    .brand .dot{width:6px;height:6px;border-radius:999px;background:var(--accent);box-shadow:var(--glow-soft);align-self:center;}
+    .brand .sub{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--fg-3);}
+    .nav-links{display:flex;align-items:center;gap:22px;}
+    .nav-links a{font-size:0.82rem;color:var(--fg-2);border:0;letter-spacing:0.01em;white-space:nowrap;transition:color var(--dur-short) var(--ease);}
+    .nav-links a:hover{color:var(--fg-1);}
+    @media(max-width:880px){.nav-links{display:none;}}
+    .nav-ham{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;border:0;background:none;color:var(--fg-2);}
+    .nav-ham span{display:block;width:22px;height:1.5px;background:currentColor;border-radius:2px;transition:transform var(--dur-short) var(--ease);}
+    @media(max-width:880px){.nav-ham{display:flex;}}
+    .nav-mobile{display:none;position:fixed;inset:0;z-index:49;background:rgba(5,7,7,0.96);backdrop-filter:blur(20px);flex-direction:column;align-items:center;justify-content:center;gap:32px;}
+    .nav-mobile.open{display:flex;}
+    .nav-mobile a{font-size:2rem;font-family:var(--font-display);font-style:italic;color:var(--fg-1);border:0;}
+    .nav-mobile a:hover{color:var(--accent);}
+    /* buttons */
+    .btn{display:inline-flex;align-items:center;gap:9px;cursor:pointer;font-family:var(--font-ui);font-size:0.86rem;font-weight:500;letter-spacing:0.01em;padding:12px 22px;border-radius:var(--r-md);border:1px solid var(--border-strong);color:var(--fg-1);background:transparent;text-decoration:none;transition:transform var(--dur-micro) var(--ease),box-shadow var(--dur-short) var(--ease),background var(--dur-short) var(--ease),border-color var(--dur-short) var(--ease);}
+    .btn:hover{box-shadow:var(--glow-ring);border-color:var(--border-accent);color:var(--fg-1);}
+    .btn:active{transform:scale(0.985);}
+    .btn .arr{transition:transform var(--dur-short) var(--ease);}
+    .btn:hover .arr{transform:translateX(3px);}
+    .btn.primary{background:var(--accent);color:var(--obsidian);border-color:transparent;font-weight:600;}
+    .btn.primary:hover{background:var(--aura-emerald-2);box-shadow:var(--glow-strong);color:var(--obsidian);}
+    .btn.ghost{background:transparent;}
+    .btn.sm{padding:9px 16px;font-size:0.8rem;}
+    /* eyebrow */
+    .eyebrow{font-family:var(--font-ui);font-size:var(--fs-eyebrow);font-weight:600;letter-spacing:var(--tracking-eyebrow);text-transform:uppercase;color:var(--fg-2);display:inline-flex;align-items:center;gap:10px;}
+    .eyebrow::before{content:"";width:6px;height:6px;border-radius:999px;background:var(--accent);box-shadow:var(--glow-soft);}
+    .eyebrow.gold::before{background:var(--aura-gold);box-shadow:0 0 18px rgba(212,184,134,0.4);}
+    /* hero */
+    .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding-bottom:clamp(48px,7vw,96px);padding-top:140px;overflow:hidden;}
+    .hero-media{position:absolute;inset:0;z-index:-2;}
+    .hero-media img{width:100%;height:100%;object-fit:cover;filter:grayscale(0.55) brightness(0.5) contrast(1.05);}
+    .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,7,0.55) 0%,rgba(5,7,7,0.2) 35%,rgba(5,7,7,0.92) 100%),radial-gradient(60% 60% at 78% 20%,rgba(70,243,168,0.18),rgba(70,243,168,0) 70%);}
+    .hero-inner{width:100%;}
+    .hero h1.lead{font-family:var(--font-display);font-weight:300;font-size:var(--fs-hero);line-height:1.0;letter-spacing:-0.025em;color:var(--fg-1);max-width:16ch;}
+    .hero h1.lead em{font-style:italic;color:var(--accent);}
+    .hero .sub{margin-top:26px;max-width:52ch;font-size:var(--fs-body-lg);color:var(--fg-2);}
+    .hero .cta-row{margin-top:38px;display:flex;flex-wrap:wrap;gap:14px;}
+    /* brand band */
+    .brandband{text-align:center;padding-block:clamp(64px,9vw,120px);}
+    .brandband .eyebrow{justify-content:center;}
+    .megabrand{font-family:var(--font-display);font-weight:300;font-size:clamp(3.4rem,13vw,11rem);line-height:0.88;letter-spacing:-0.04em;color:var(--fg-1);margin-top:20px;}
+    .megabrand em{font-style:italic;color:var(--accent);}
+    .megabrand .llc{display:block;font-family:var(--font-mono);font-style:normal;font-weight:400;font-size:clamp(0.6rem,1.2vw,0.82rem);letter-spacing:0.42em;color:var(--fg-3);margin-top:18px;}
+    .bb-tag{margin:26px auto 0;max-width:62ch;font-size:var(--fs-body-lg);color:var(--fg-2);}
+    .bb-rule{width:64px;height:1px;background:var(--border-accent);margin:30px auto 0;}
+    /* stats */
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;margin-top:clamp(48px,7vw,80px);}
+    .stat{background:var(--bg);padding:28px clamp(18px,2.4vw,32px);}
+    .stat .n{font-family:var(--font-mono);font-size:clamp(1.6rem,3.4vw,2.6rem);color:var(--fg-1);letter-spacing:-0.02em;}
+    .stat .n span{color:var(--accent);}
+    .stat .l{margin-top:8px;font-size:0.78rem;color:var(--fg-3);letter-spacing:0.02em;text-transform:uppercase;}
+    @media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr);}}
+    /* what we do */
+    .wwd{display:grid;grid-template-columns:1.05fr 0.95fr;gap:clamp(32px,5vw,72px);align-items:start;}
+    @media(max-width:880px){.wwd{grid-template-columns:1fr;}}
+    .wwd-list{margin-top:30px;display:grid;gap:16px;}
+    .wwd-list li{list-style:none;display:flex;gap:13px;align-items:flex-start;font-size:1.02rem;color:var(--fg-1);line-height:1.5;}
+    .wwd-list .ck{color:var(--accent);flex:0 0 auto;margin-top:3px;}
+    .wwd-list svg{width:19px;height:19px;stroke-width:1.5;}
+    .facts{background:var(--bg-elev-1);border:1px solid var(--border);border-radius:var(--r-xl);padding:clamp(24px,3vw,36px);box-shadow:var(--inset-hl);}
+    .facts .fh{display:flex;align-items:baseline;gap:9px;padding-bottom:18px;border-bottom:1px solid var(--border);}
+    .facts .fh .fn{font-family:var(--font-display);font-style:italic;font-weight:500;font-size:1.5rem;color:var(--fg-1);}
+    .facts .fh .fd{width:6px;height:6px;border-radius:999px;background:var(--accent);box-shadow:var(--glow-soft);align-self:center;}
+    .facts .row{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--border);}
+    .facts .row:last-child{border-bottom:0;padding-bottom:0;}
+    .facts .rk{font-size:0.72rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--fg-3);flex:0 0 auto;padding-top:2px;}
+    .facts .rv{text-align:right;color:var(--fg-1);font-size:0.95rem;}
+    .facts .rv .mono{color:var(--accent);}
+    /* ie */
+    .ie-grid{margin-top:52px;display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+    @media(max-width:880px){.ie-grid{grid-template-columns:1fr;}}
+    .ie-card{background:var(--bg-elev-1);border:1px solid var(--border);border-radius:var(--r-xl);padding:clamp(28px,3vw,40px);box-shadow:var(--inset-hl);transition:border-color var(--dur-short) var(--ease),box-shadow var(--dur-short) var(--ease);}
+    .ie-card:hover{border-color:var(--border-accent);box-shadow:var(--inset-hl),var(--glow-soft);}
+    .ie-card .ie-top{display:flex;align-items:center;gap:14px;}
+    .ie-card .ico{width:48px;height:48px;flex:0 0 auto;display:grid;place-items:center;border-radius:var(--r-md);border:1px solid var(--border);color:var(--accent);background:var(--accent-soft);}
+    .ie-card .ico svg{width:23px;height:23px;stroke-width:1.5;}
+    .ie-card .ie-dir{font-size:var(--fs-eyebrow);font-weight:600;letter-spacing:var(--tracking-eyebrow);text-transform:uppercase;color:var(--fg-2);}
+    .ie-card h3{margin-top:22px;font-family:var(--font-display);font-style:italic;font-weight:400;font-size:clamp(1.6rem,2.6vw,2rem);color:var(--fg-1);line-height:1.1;}
+    .ie-card>p{margin-top:14px;color:var(--fg-2);font-size:1.02rem;line-height:1.6;}
+    .ie-card ul{margin-top:22px;padding-top:22px;border-top:1px solid var(--border);list-style:none;display:grid;gap:12px;}
+    .ie-card li{display:flex;align-items:flex-start;gap:11px;font-size:0.95rem;color:var(--fg-1);}
+    .ie-card li svg{width:17px;height:17px;stroke-width:1.6;color:var(--accent);flex:0 0 auto;margin-top:2px;}
+    .ie-card.export .ico{color:var(--aura-gold);background:rgba(212,184,134,0.14);}
+    .ie-card.export li svg{color:var(--aura-gold);}
+    /* section heads */
+    .head{max-width:64ch;}
+    .head h2{margin-top:18px;font-family:var(--font-display);font-weight:300;font-size:var(--fs-display);line-height:1.05;letter-spacing:-0.02em;}
+    .head h2 em{font-style:italic;color:var(--aura-gold);}
+    .head p{margin-top:18px;font-size:var(--fs-body-lg);color:var(--fg-2);max-width:56ch;}
+    /* services */
+    .svc-grid{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+    @media(max-width:920px){.svc-grid{grid-template-columns:repeat(2,1fr);}}
+    @media(max-width:600px){.svc-grid{grid-template-columns:1fr;}}
+    .card{background:var(--bg-elev-1);border:1px solid var(--border);border-radius:var(--r-lg);padding:32px;box-shadow:var(--inset-hl);position:relative;overflow:hidden;transition:transform var(--dur-medium) var(--ease),border-color var(--dur-short) var(--ease),box-shadow var(--dur-short) var(--ease);}
+    .card:hover{transform:translateY(-4px);border-color:var(--border-accent);box-shadow:var(--inset-hl),var(--glow-soft);}
+    .card .ico{width:46px;height:46px;display:grid;place-items:center;border-radius:var(--r-md);border:1px solid var(--border);color:var(--accent);background:var(--accent-soft);}
+    .card .ico svg{width:22px;height:22px;stroke-width:1.5;}
+    .card h3{margin-top:22px;font-weight:500;font-size:1.22rem;color:var(--fg-1);}
+    .card p{margin-top:10px;font-size:0.95rem;color:var(--fg-2);line-height:1.55;}
+    .card .idx{position:absolute;top:24px;right:28px;font-family:var(--font-mono);font-size:0.72rem;color:var(--fg-3);}
+    /* network */
+    .net{display:grid;grid-template-columns:1.05fr 0.95fr;gap:clamp(32px,5vw,72px);align-items:center;}
+    @media(max-width:880px){.net{grid-template-columns:1fr;}}
+    .net-media{position:relative;border-radius:var(--r-xl);overflow:hidden;border:1px solid var(--border);aspect-ratio:5/4;box-shadow:var(--inset-hl);}
+    .net-media img{width:100%;height:100%;object-fit:cover;filter:grayscale(0.5) brightness(0.6) contrast(1.05);}
+    .net-media::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 70% at 30% 20%,rgba(70,243,168,0.16),rgba(70,243,168,0) 70%),linear-gradient(180deg,transparent 40%,rgba(5,7,7,0.7));}
+    .regions{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;}
+    .region{background:var(--bg);padding:18px 20px;}
+    .region .rn{font-weight:500;color:var(--fg-1);font-size:0.98rem;}
+    .region .rc{margin-top:4px;font-family:var(--font-mono);font-size:0.74rem;color:var(--fg-3);letter-spacing:0.04em;}
+    /* process */
+    .steps{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+    @media(max-width:860px){.steps{grid-template-columns:1fr 1fr;}}
+    @media(max-width:520px){.steps{grid-template-columns:1fr;}}
+    .step{border-top:1px solid var(--border-strong);padding-top:22px;}
+    .step .sn{font-family:var(--font-mono);font-size:0.78rem;color:var(--accent);letter-spacing:0.1em;}
+    .step h4{margin-top:14px;font-family:var(--font-display);font-style:italic;font-weight:400;font-size:1.7rem;color:var(--fg-1);}
+    .step p{margin-top:10px;font-size:0.92rem;color:var(--fg-2);}
+    /* gallery */
+    .gallery{margin-top:44px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+    @media(max-width:920px){.gallery{grid-template-columns:repeat(3,1fr);}}
+    @media(max-width:620px){.gallery{grid-template-columns:repeat(2,1fr);}}
+    .tile{position:relative;aspect-ratio:4/3;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--border);box-shadow:var(--inset-hl);background:linear-gradient(140deg,var(--emerald-deep),var(--carbon) 70%);transition:border-color var(--dur-short) var(--ease),transform var(--dur-medium) var(--ease),box-shadow var(--dur-short) var(--ease);cursor:pointer;}
+    .tile:hover{transform:translateY(-3px);border-color:var(--border-accent);box-shadow:var(--inset-hl),var(--glow-soft);}
+    .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(0.12) brightness(0.86) contrast(1.03);transition:transform var(--dur-long) var(--ease);}
+    .tile:hover img{transform:scale(1.06);}
+    .tile.noimg img{display:none;}
+    .tile::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(5,7,7,0) 38%,rgba(5,7,7,0.86) 100%);}
+    .tile .gi{display:none;position:absolute;inset:0;place-items:center;z-index:1;color:var(--accent);opacity:0.5;}
+    .tile.noimg .gi{display:grid;}
+    .tile .gi svg{width:38px;height:38px;stroke-width:1.25;}
+    .tile .tl{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:14px 16px;display:flex;align-items:center;gap:9px;font-weight:500;font-size:0.96rem;color:var(--bone);}
+    .tile .tl::before{content:"";flex:0 0 auto;width:6px;height:6px;border-radius:999px;background:var(--accent);box-shadow:var(--glow-soft);}
+    .tile .hint{position:absolute;top:10px;right:10px;z-index:2;display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:var(--r-pill);background:rgba(5,7,7,0.55);backdrop-filter:blur(8px);border:1px solid var(--border);color:var(--bone);font-size:0.66rem;letter-spacing:0.04em;opacity:0;transform:translateY(-5px);transition:opacity var(--dur-short) var(--ease),transform var(--dur-short) var(--ease);}
+    .tile:hover .hint,.tile:focus-visible .hint{opacity:1;transform:none;}
+    .tile:focus-visible{outline:1px solid var(--accent);outline-offset:2px;}
+    /* modal */
+    .modal-overlay{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(3,5,5,0.74);backdrop-filter:blur(8px);}
+    .modal-overlay.open{display:flex;}
+    .modal{width:min(720px,100%);max-height:90vh;overflow:auto;position:relative;background:var(--bg-elev-1);border:1px solid var(--border-strong);border-radius:var(--r-xl);box-shadow:var(--modal-lift);opacity:0;transform:translateY(14px) scale(0.985);transition:opacity var(--dur-medium) var(--ease),transform var(--dur-medium) var(--ease);}
+    .modal-overlay.open .modal{opacity:1;transform:none;}
+    .m-media{position:relative;height:230px;}
+    .m-media img{width:100%;height:100%;object-fit:cover;filter:grayscale(0.1) brightness(0.82) contrast(1.03);}
+    .m-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,19,17,0) 30%,var(--bg-elev-1) 100%);}
+    .m-close{position:absolute;top:14px;right:14px;z-index:3;width:40px;height:40px;border-radius:999px;cursor:pointer;display:grid;place-items:center;background:rgba(5,7,7,0.55);backdrop-filter:blur(8px);border:1px solid var(--border);color:var(--bone);transition:border-color var(--dur-short) var(--ease),background var(--dur-short) var(--ease);}
+    .m-close:hover{border-color:var(--border-accent);background:rgba(5,7,7,0.75);}
+    .m-close svg{width:18px;height:18px;stroke-width:1.6;}
+    .m-body{padding:26px clamp(22px,3vw,34px) 32px;}
+    .m-title{font-family:var(--font-display);font-weight:400;font-size:clamp(1.7rem,3.4vw,2.3rem);line-height:1.1;letter-spacing:-0.01em;color:var(--fg-1);margin-top:10px;}
+    .m-rate{margin-top:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+    .stars{color:var(--aura-gold);letter-spacing:2px;font-size:1.05rem;}
+    .m-rate .rv{font-family:var(--font-mono);font-size:0.92rem;color:var(--fg-1);white-space:nowrap;}
+    .m-rate .rc{font-size:0.84rem;color:var(--fg-3);}
+    .m-desc{margin-top:16px;color:var(--fg-2);font-size:var(--fs-body-lg);line-height:1.6;}
+    .m-stats{margin-top:24px;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;}
+    @media(max-width:560px){.m-stats{grid-template-columns:1fr 1fr;}}
+    .m-stat{background:var(--bg);padding:16px 14px;}
+    .m-stat .v{font-family:var(--font-mono);font-size:clamp(1.3rem,3vw,1.6rem);color:var(--fg-1);letter-spacing:-0.02em;}
+    .m-stat .v span{color:var(--accent);}
+    .m-stat .k{margin-top:6px;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--fg-3);}
+    .m-cols{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+    @media(max-width:560px){.m-cols{grid-template-columns:1fr;}}
+    .m-cols h5{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--fg-3);margin-bottom:12px;}
+    .m-cols ul{list-style:none;display:grid;gap:9px;}
+    .m-cols li{display:flex;align-items:center;gap:9px;font-size:0.92rem;color:var(--fg-1);}
+    .m-cols li::before{content:"";flex:0 0 auto;width:5px;height:5px;border-radius:999px;background:var(--accent);}
+    .m-cols .dest li::before{background:var(--aura-gold);}
+    .m-foot{margin-top:28px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+    /* about */
+    .about{display:grid;grid-template-columns:0.9fr 1.1fr;gap:clamp(32px,5vw,72px);align-items:center;}
+    @media(max-width:880px){.about{grid-template-columns:1fr;}}
+    .about-media{border-radius:var(--r-xl);overflow:hidden;border:1px solid var(--border);aspect-ratio:4/5;}
+    .about-media img{width:100%;height:100%;object-fit:cover;filter:grayscale(0.6) brightness(0.62) contrast(1.04);}
+    .about blockquote{font-family:var(--font-display);font-style:italic;font-weight:300;font-size:clamp(1.6rem,3vw,2.5rem);line-height:1.25;color:var(--fg-1);}
+    .about blockquote em{color:var(--accent);font-style:italic;}
+    .about .by{margin-top:24px;font-family:var(--font-mono);font-size:0.78rem;letter-spacing:0.06em;color:var(--fg-3);text-transform:uppercase;}
+    /* contact */
+    .contact-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:clamp(32px,5vw,64px);align-items:start;}
+    @media(max-width:920px){.contact-grid{grid-template-columns:1fr;}}
+    .contact-info .line{display:flex;gap:14px;padding:18px 0;border-top:1px solid var(--border);}
+    .contact-info .line:first-of-type{border-top:0;}
+    .contact-info .ci{color:var(--accent);flex:0 0 auto;margin-top:2px;}
+    .contact-info .ci svg{width:18px;height:18px;stroke-width:1.5;}
+    .contact-info .ck{font-size:0.72rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--fg-3);}
+    .contact-info .cv{margin-top:3px;color:var(--fg-1);font-size:1rem;}
+    .form-panel{background:var(--bg-glass);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid var(--border);border-radius:var(--r-xl);padding:clamp(24px,3vw,40px);box-shadow:var(--inset-hl),var(--modal-lift);}
+    .form-panel .fhint{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--fg-3);}
+    form.native{margin-top:22px;display:grid;gap:16px;}
+    .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+    @media(max-width:520px){.row2{grid-template-columns:1fr;}}
+    .fld{display:grid;gap:7px;}
+    .fld label{font-size:0.74rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--fg-3);}
+    .fld input,.fld select,.fld textarea{font-family:var(--font-ui);font-size:0.95rem;color:var(--fg-1);background:var(--obsidian);border:1px solid var(--border-strong);border-radius:var(--r-sm);padding:12px 14px;outline:none;transition:border-color var(--dur-short) var(--ease),box-shadow var(--dur-short) var(--ease);width:100%;}
+    .fld select option{background:var(--carbon);}
+    .fld textarea{resize:vertical;min-height:110px;}
+    .fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--border-accent);box-shadow:0 0 0 3px var(--accent-soft);}
+    .fld input::placeholder,.fld textarea::placeholder{color:var(--fg-3);}
+    .form-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:6px;flex-wrap:wrap;}
+    .form-note{font-size:0.78rem;color:var(--fg-3);}
+    .sent{display:none;padding:16px 18px;border-radius:var(--r-md);border:1px solid var(--border-accent);background:var(--accent-soft);color:var(--fg-1);font-size:0.92rem;align-items:center;gap:10px;}
+    .sent.show{display:flex;}
+    .sent.err{border-color:rgba(212,184,134,0.45);background:rgba(212,184,134,0.12);}
+    /* footer */
+    footer{border-top:1px solid var(--border);padding-block:56px;}
+    .foot-grid{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;flex-wrap:wrap;}
+    .foot-links{display:flex;gap:40px;flex-wrap:wrap;}
+    .foot-col{display:grid;gap:10px;}
+    .foot-col .ft{font-size:0.72rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--fg-3);margin-bottom:4px;}
+    .foot-col a{font-size:0.9rem;color:var(--fg-2);border:0;}
+    .foot-col a:hover{color:var(--accent);}
+    .foot-bottom{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+    .foot-bottom span{font-size:0.78rem;color:var(--fg-3);}
+    /* reveal */
+    .reveal{opacity:0;transform:translateY(14px);transition:opacity 900ms var(--ease),transform 900ms var(--ease);}
+    .reveal.in{opacity:1;transform:none;}
+    @media(prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none;}.modal{transition:none;}}
+  </style>
+</head>
+<body>
+  <div class="field" aria-hidden="true"><div class="bloom"></div><div class="bloom gold"></div></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="nav-shell">
+    <nav class="nav" role="navigation" aria-label="Main">
+      <a href="#top" class="brand"><span class="mark">Praxon Meridian</span><span class="dot"></span></a>
+      <div class="nav-links">
+        <a href="#whatwedo">What We Do</a><a href="#services">Services</a><a href="#network">Network</a><a href="#process">Process</a><a href="#about">About</a>
+      </div>
+      <a href="#contact" class="btn primary sm nav-cta">Request a Quote</a>
+      <button class="nav-ham" id="navHam" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile navigation">
+    <a href="#whatwedo" class="nav-m-link">What We Do</a><a href="#services" class="nav-m-link">Services</a><a href="#network" class="nav-m-link">Network</a><a href="#process" class="nav-m-link">Process</a><a href="#about" class="nav-m-link">About</a><a href="#contact" class="btn primary nav-m-link">Request a Quote</a>
+  </nav>
+
+  <main id="top">
+    <header class="hero">
+      <div class="hero-media"><img src="https://images.unsplash.com/photo-1605745341112-85968b19335b?auto=format&fit=crop&w=1920&q=80" alt="Aerial view of a global container port at dusk"></div>
+      <div class="wrap hero-inner">
+        <span class="eyebrow reveal">Global Import &amp; Export · Any Product</span>
+        <h1 class="lead reveal" style="margin-top:22px;">If it ships, we <em>move it.</em></h1>
+        <p class="sub reveal">From fresh produce and packaged foods to industrial machinery and engineering equipment — we source, ship and clear any product to any market across 40+ countries. One desk for your entire supply chain.</p>
+        <div class="cta-row reveal"><a href="#contact" class="btn primary">Start a Shipment <span class="arr">→</span></a><a href="#services" class="btn ghost">Explore Capabilities</a></div>
+      </div>
+    </header>
+
+    <section class="brandband" id="brand">
+      <div class="wrap">
+        <span class="eyebrow reveal">Global Import &amp; Export · Est. 2008</span>
+        <h1 class="megabrand reveal">Praxon <em>Meridian</em><span class="llc">L L C</span></h1>
+        <div class="bb-rule reveal"></div>
+        <p class="bb-tag reveal">We buy, sell, ship and clear goods of every kind — foods, fresh produce, machinery and engineering equipment — for clients across 40+ countries, from our base in Hyderabad, India.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:0;">
+      <div class="wrap">
+        <div class="stats reveal">
+          <div class="stat"><div class="n">40<span>+</span></div><div class="l">Markets served</div></div>
+          <div class="stat"><div class="n">$1.2<span>B</span></div><div class="l">Goods moved / yr</div></div>
+          <div class="stat"><div class="n">99.4<span>%</span></div><div class="l">On-time clearance</div></div>
+          <div class="stat"><div class="n">18<span>yr</span></div><div class="l">In global trade</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="whatwedo">
+      <div class="wrap wwd">
+        <div class="reveal">
+          <span class="eyebrow">About Praxon Meridian</span>
+          <h2 style="font-family:var(--font-display);font-weight:300;font-size:var(--fs-display);line-height:1.05;letter-spacing:-0.02em;margin-top:18px;">What we do, in <em style="font-style:italic;color:var(--accent);">plain terms.</em></h2>
+          <p style="margin-top:18px;color:var(--fg-2);font-size:var(--fs-body-lg);max-width:54ch;">Praxon Meridian LLC is a full-service import and export house. You tell us what you want to buy or sell — we handle everything in between, and deliver it anywhere in the world.</p>
+          <ul class="wwd-list">
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><span>We find trusted suppliers and inspect quality before any money changes hands.</span></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span><span>We book and track your cargo by sea, air and road — with cold chain for fresh foods.</span></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span><span>We file every customs document and clear duties, so nothing gets stuck at the border.</span></li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span>We deliver to your door with one point of contact and full cost transparency.</span></li>
+          </ul>
+          <div style="margin-top:34px;display:flex;flex-wrap:wrap;gap:14px;"><a href="#contact" class="btn primary">Request a Quote <span class="arr">→</span></a><a href="#services" class="btn ghost">See Our Services</a></div>
+        </div>
+        <aside class="facts reveal">
+          <div class="fh"><span class="fn">Praxon Meridian</span><span class="fd"></span><span style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--fg-3);">LLC</span></div>
+          <div class="row"><span class="rk">Business</span><span class="rv">Global import &amp; export trading house</span></div>
+          <div class="row"><span class="rk">Founded</span><span class="rv"><span class="mono">2008</span></span></div>
+          <div class="row"><span class="rk">Headquarters</span><span class="rv">Hyderabad, Telangana<br>India</span></div>
+          <div class="row"><span class="rk">Markets</span><span class="rv"><span class="mono">40+</span> countries worldwide</span></div>
+          <div class="row"><span class="rk">Licensing</span><span class="rv">Licensed customs broker<br>IATA cargo agent</span></div>
+          <div class="row"><span class="rk">Specialties</span><span class="rv">Foods &amp; fresh produce · Industrial &amp; engineering goods</span></div>
+          <div class="row"><span class="rk">Contact</span><span class="rv">chandarrathala9@gmail.com<br>+1 (813) 418–9804</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="import-export">
+      <div class="wrap">
+        <div class="head reveal"><span class="eyebrow">Import &amp; Export</span><h2>Both directions of trade, <em>fully managed.</em></h2><p>Whether you are buying from the world or selling to it, Praxon Meridian runs the whole journey — paperwork, freight, customs and payment — so you only deal with one team.</p></div>
+        <div class="ie-grid">
+          <article class="ie-card import reveal">
+            <div class="ie-top"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></div><span class="ie-dir">Import · goods coming in</span></div>
+            <h3>Bringing the world to you.</h3>
+            <p>We source products from overseas and land them in your market — finding the right supplier, agreeing the price, shipping the cargo in, and clearing customs so stock reaches your warehouse ready to sell.</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5"/></svg>Overseas supplier sourcing &amp; quality checks</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5"/></svg>Price &amp; contract negotiation on your behalf</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5"/></svg>Inbound ocean, air &amp; reefer freight</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5"/></svg>Customs clearance &amp; duty handling</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5"/></svg>Landed-cost reporting &amp; delivery to your door</li>
+            </ul>
+          </article>
+          <article class="ie-card export reveal">
+            <div class="ie-top"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 21V9"/><path d="M7 14l5-5 5 5"/><path d="M4 3h16"/></svg></div><span class="ie-dir">Export · goods going out</span></div>
+            <h3>Taking you to the world.</h3>
+            <p>We place your products with buyers across the globe — opening new markets, preparing every export document, packing and shipping safely, and meeting each destination's rules and standards.</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5"/></svg>Buyer &amp; market matching in 40+ countries</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5"/></svg>Export documentation, licences &amp; certificates</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5"/></svg>Export-grade packing &amp; labelling</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5"/></svg>Outbound freight &amp; destination compliance</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5"/></svg>Secure payment terms &amp; trade finance</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="head reveal"><span class="eyebrow">Capabilities</span><h2>One desk for <em>any product, any market.</em></h2><p>From the first purchase order to final-mile delivery, every link in your supply chain — perishable or industrial — runs through a single accountable team.</p></div>
+        <div class="svc-grid">
+          <article class="card reveal"><span class="idx">01</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></div><h3>Import Management</h3><p>Supplier vetting, consolidated freight and landed-cost modelling so your inventory arrives priced and predictable.</p></article>
+          <article class="card reveal"><span class="idx">02</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22V8"/><path d="M5 15l7-7 7 7"/><path d="M4 3h16"/></svg></div><h3>Export Programs</h3><p>Market entry, documentation and distributor matching to place your products onto shelves in new territories.</p></article>
+          <article class="card reveal"><span class="idx">03</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><h3>Freight &amp; Logistics</h3><p>Ocean, air, reefer and overland routing with live tracking — including temperature-controlled cold chain for perishable foods.</p></article>
+          <article class="card reveal"><span class="idx">04</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Customs &amp; Compliance</h3><p>Classification, duty optimisation and full regulatory clearance across every jurisdiction we operate in.</p></article>
+          <article class="card reveal"><span class="idx">05</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><h3>Sourcing &amp; Procurement</h3><p>Audited factory networks and quality control on the ground, turning a spec sheet into a reliable supply line.</p></article>
+          <article class="card reveal"><span class="idx">06</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Trade Finance</h3><p>Letters of credit, working-capital bridges and FX hedging so a large order never strains your balance sheet.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="network">
+      <div class="wrap net">
+        <div class="net-media reveal"><img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1400&q=80" alt="Stacked shipping containers" loading="lazy"></div>
+        <div class="reveal">
+          <span class="eyebrow gold">The Network</span>
+          <h2 style="font-family:var(--font-display);font-weight:300;font-size:var(--fs-display);line-height:1.05;letter-spacing:-0.02em;margin-top:18px;">Ports, partners and people on <em style="font-style:italic;color:var(--aura-gold);">every continent.</em></h2>
+          <p style="margin-top:18px;color:var(--fg-2);font-size:var(--fs-body-lg);max-width:48ch;">Bonded warehousing, vetted carriers and licensed brokers in the corridors that matter — so goods keep moving when borders, weather or paperwork would otherwise stall them.</p>
+          <div class="regions">
+            <div class="region"><div class="rn">East &amp; Southeast Asia</div><div class="rc">SHA · SIN · HKG · HCM</div></div>
+            <div class="region"><div class="rn">Europe</div><div class="rc">RTM · HAM · ANR · FXT</div></div>
+            <div class="region"><div class="rn">North America</div><div class="rc">LAX · NYC · SAV · YVR</div></div>
+            <div class="region"><div class="rn">Middle East &amp; Africa</div><div class="rc">JEA · DXB · DUR · MBA</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="wrap">
+        <div class="head reveal"><span class="eyebrow">How We Work</span><h2>A clear line from <em>order to arrival.</em></h2></div>
+        <div class="steps">
+          <div class="step reveal"><div class="sn">STEP 01</div><h4>Scope</h4><p>We map your product, target markets, volumes and constraints into a costed trade plan.</p></div>
+          <div class="step reveal"><div class="sn">STEP 02</div><h4>Source</h4><p>Suppliers are audited, samples approved and contracts secured with quality terms locked in.</p></div>
+          <div class="step reveal"><div class="sn">STEP 03</div><h4>Move</h4><p>Freight is booked, documents filed and customs cleared — tracked live from gate to gate.</p></div>
+          <div class="step reveal"><div class="sn">STEP 04</div><h4>Deliver</h4><p>Goods land at your dock, reconciled and inspection-ready, with a full landed-cost report.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="industries" style="padding-top:0;">
+      <div class="wrap">
+        <div class="head reveal"><span class="eyebrow gold">What We Trade</span><h2>Every category, <em>handled properly.</em></h2><p>Foods and fresh produce, raw materials, finished goods, heavy engineering — whatever you make or need, we have the carriers, cold chain and clearances to move it.</p></div>
+        <div class="gallery">
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80" alt="Fresh vegetables" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/></svg></span><figcaption class="tl">Fresh vegetables</figcaption><span class="hint">View details</span></figure>
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=800&q=80" alt="Fresh fruits" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 7l9-4 9 4-9 4-9-4z"/></svg></span><figcaption class="tl">Fresh fruits</figcaption><span class="hint">View details</span></figure>
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80" alt="Grains and rice" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 7l9-4 9 4-9 4-9-4z"/></svg></span><figcaption class="tl">Grains &amp; rice</figcaption><span class="hint">View details</span></figure>
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=800&q=80" alt="Packaged foods" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 7l9-4 9 4-9 4-9-4z"/></svg></span><figcaption class="tl">Packaged foods</figcaption><span class="hint">View details</span></figure>
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1447279506476-3faec8071eee?auto=format&fit=crop&w=800&q=80" alt="Coffee tea and spices" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 7l9-4 9 4-9 4-9-4z"/></svg></span><figcaption class="tl">Coffee, tea &amp; spices</figcaption><span class="hint">View details</span></figure>
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80" alt="Industrial machinery" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1l2-1.6-2-3.4-2.4 1a7 7 0 0 0-1.7-1l-.4-2.5h-4l-.4 2.5a7 7 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7 7 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7 7 0 0 0 1.7 1l.4 2.5h4l.4-2.5a7 7 0 0 0 1.7-1l2.4 1 2-3.4-2-1.6a7 7 0 0 0 .1-1z"/></svg></span><figcaption class="tl">Industrial machinery</figcaption><span class="hint">View details</span></figure>
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80" alt="Engineering equipment" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22V8"/><path d="M5 15l7-7 7 7"/></svg></span><figcaption class="tl">Engineering equipment</figcaption><span class="hint">View details</span></figure>
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80" alt="Automotive parts" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/></svg></span><figcaption class="tl">Automotive parts</figcaption><span class="hint">View details</span></figure>
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=80" alt="Textiles and apparel" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 7l9-4 9 4-9 4-9-4z"/></svg></span><figcaption class="tl">Textiles &amp; apparel</figcaption><span class="hint">View details</span></figure>
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Building materials" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 21h18M5 21V10l7-5 7 5v11"/></svg></span><figcaption class="tl">Building materials</figcaption><span class="hint">View details</span></figure>
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80" alt="Chemicals and polymers" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 3v6l-5 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-9V3"/><path d="M8 3h8"/></svg></span><figcaption class="tl">Chemicals &amp; polymers</figcaption><span class="hint">View details</span></figure>
+          <figure class="tile reveal" tabindex="0"><img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=80" alt="Consumer electronics" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span><figcaption class="tl">Consumer electronics</figcaption><span class="hint">View details</span></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <div class="about-media reveal"><img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1100&q=80" alt="Cargo vessel" loading="lazy"></div>
+        <div class="reveal">
+          <span class="eyebrow">The Firm</span>
+          <blockquote style="margin-top:22px;">Trade is trust made physical. We move <em>cargo</em> like it carries our name — because it does.</blockquote>
+          <p style="margin-top:22px;color:var(--fg-2);font-size:var(--fs-body-lg);max-width:50ch;">Founded as a boutique brokerage and grown into a full-service trade house, Praxon Meridian pairs the reach of a global forwarder with the attention of a private desk. One point of contact. Total accountability.</p>
+          <div class="by">— The Praxon Meridian partnership</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="head reveal" style="margin-bottom:48px;">
+          <span class="eyebrow">Contact</span>
+          <h2>Tell us what you're <em>moving.</em></h2>
+          <p>Share your route, commodity and volume. A trade specialist responds within one business day.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="line"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 4h16v16H4z"/><path d="M4 6l8 6 8-6"/></svg></span><div><div class="ck">Email</div><div class="cv">chandarrathala9@gmail.com</div></div></div>
+            <div class="line"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><div class="ck">Phone</div><div class="cv">+1 (813) 418–9804</div></div></div>
+            <div class="line"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><div class="ck">Headquarters</div><div class="cv">Hyderabad, Telangana · India</div></div></div>
+            <div class="line"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><div class="ck">Hours</div><div class="cv">Mon–Sat · 09:00–19:00 IST</div></div></div>
+          </div>
+          <div class="form-panel reveal">
+            <div class="fhint">Trade enquiry · secure intake</div>
+            <form class="native" id="enquiryForm" novalidate>
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+              <div class="row2">
+                <div class="fld"><label for="nm">Full name *</label><input id="nm" name="name" placeholder="Jane Okafor" required></div>
+                <div class="fld"><label for="co">Company</label><input id="co" name="company" placeholder="Meridian Trading Co."></div>
+              </div>
+              <div class="row2">
+                <div class="fld"><label for="em">Email *</label><input id="em" name="email" type="email" placeholder="you@company.com" required></div>
+                <div class="fld"><label for="sv">Service</label>
+                  <select id="sv" name="service"><option>Import management</option><option>Export program</option><option>Freight &amp; logistics</option><option>Customs &amp; compliance</option><option>Sourcing &amp; procurement</option><option>Trade finance</option></select>
+                </div>
+              </div>
+              <div class="row2">
+                <div class="fld"><label for="ro">Trade route</label><input id="ro" name="route" placeholder="Shanghai → Hyderabad"></div>
+                <div class="fld"><label for="cm">Commodity</label><input id="cm" name="commodity" placeholder="Consumer electronics"></div>
+              </div>
+              <div class="fld"><label for="ms">Details</label><textarea id="ms" name="message" placeholder="Volume, timeline, Incoterms, anything we should know."></textarea></div>
+              <div class="form-foot">
+                <span class="form-note">We reply within one business day. No card, no obligation.</span>
+                <button type="submit" class="btn primary" id="submitBtn">Send Enquiry <span class="arr">→</span></button>
+              </div>
+              <div class="sent" id="sentMsg"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" style="color:var(--accent);flex-shrink:0"><path d="M20 6L9 17l-5-5"/></svg>Thank you — your enquiry is in. A trade specialist will be in touch shortly.</div>
+              <div class="sent err" id="errMsg"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" style="color:var(--aura-gold);flex-shrink:0"><path d="M12 9v4M12 17h.01"/></svg><span id="errText">Could not send right now — please email chandarrathala9@gmail.com directly.</span></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="catModal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="modal">
+      <button class="m-close" id="mClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <div class="m-media"><img id="mImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt=""></div>
+      <div class="m-body">
+        <span class="eyebrow gold">What we trade</span>
+        <h3 class="m-title" id="mTitle"></h3>
+        <div class="m-rate"><span class="stars" id="mStars"></span><span class="rv" id="mRv"></span><span class="rc" id="mRc"></span></div>
+        <p class="m-desc" id="mDesc"></p>
+        <div class="m-stats">
+          <div class="m-stat"><div class="v" id="mYears"></div><div class="k">Years exporting</div></div>
+          <div class="m-stat"><div class="v" id="mClients"></div><div class="k">Happy clients</div></div>
+          <div class="m-stat"><div class="v" id="mRating"></div><div class="k">Average rating</div></div>
+          <div class="m-stat"><div class="v" id="mOnTime"></div><div class="k">On-time</div></div>
+        </div>
+        <div class="m-cols"><div><h5>What we ship</h5><ul id="mShip"></ul></div><div><h5>Top destinations</h5><ul class="dest" id="mDest"></ul></div></div>
+        <div class="m-foot"><a href="#contact" class="btn primary" id="mCta">Request a Quote <span class="arr">→</span></a><span class="form-note">Trusted by importers in 40+ countries.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div style="max-width:34ch;">
+          <div class="brand" style="margin-bottom:14px;"><span class="mark">Praxon Meridian</span><span class="dot"></span><span class="sub">LLC</span></div>
+          <p style="font-size:0.9rem;color:var(--fg-3);">Global import &amp; export solutions. Sourcing, freight, customs and trade finance — one accountable desk.</p>
+        </div>
+        <div class="foot-links">
+          <div class="foot-col"><span class="ft">Company</span><a href="#about">About</a><a href="#network">Network</a><a href="#process">Process</a></div>
+          <div class="foot-col"><span class="ft">Services</span><a href="#services">Import</a><a href="#services">Export</a><a href="#services">Freight</a><a href="#services">Customs</a></div>
+          <div class="foot-col"><span class="ft">Contact</span><a href="#contact">Request a quote</a><a href="mailto:chandarrathala9@gmail.com">chandarrathala9@gmail.com</a><a href="tel:+18134189804">+1 (813) 418–9804</a></div>
+        </div>
+      </div>
+      <div class="foot-bottom"><span>© 2026 Praxon Meridian LLC. All rights reserved.</span><span style="font-family:var(--font-mono);">Hyderabad, Telangana · India — Licensed customs broker · IATA cargo agent</span></div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav
+    const ham=document.getElementById('navHam'),mob=document.getElementById('navMobile');
+    ham.addEventListener('click',()=>{const o=mob.classList.toggle('open');ham.setAttribute('aria-expanded',o);});
+    document.querySelectorAll('.nav-m-link').forEach(a=>a.addEventListener('click',()=>{mob.classList.remove('open');ham.setAttribute('aria-expanded',false);}));
+
+    // Contact form — posts to /api/contact (Render backend), falls back to Formspree
+    const BACKEND='/api/contact';
+    const FALLBACK='https://formspree.io/f/xojzyzge';
+    (function(){
+      const form=document.getElementById('enquiryForm'),sent=document.getElementById('sentMsg'),err=document.getElementById('errMsg'),errTxt=document.getElementById('errText'),btn=document.getElementById('submitBtn');
+      form.addEventListener('submit',async function(e){
+        e.preventDefault();err.classList.remove('show');sent.classList.remove('show');
+        if(!form.checkValidity()){form.reportValidity();return;}
+        if(form._gotcha&&form._gotcha.value)return;
+        const orig=btn.innerHTML;btn.disabled=true;btn.style.opacity='0.6';btn.textContent='Sending…';
+        const data={name:form.name.value.trim(),company:form.company.value.trim(),email:form.email.value.trim(),service:form.service.value,route:form.route.value.trim(),commodity:form.commodity.value.trim(),message:form.message.value.trim()};
+        let ok=false;
+        try{const r=await fetch(BACKEND,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});if(r.ok)ok=true;}catch(_){}
+        if(!ok){try{const fd=new FormData(form);const r=await fetch(FALLBACK,{method:'POST',body:fd,headers:{Accept:'application/json'}});if(r.ok)ok=true;}catch(_){}}
+        btn.innerHTML=orig;btn.disabled=false;btn.style.opacity='1';
+        if(ok){form.reset();sent.classList.add('show');btn.disabled=true;btn.style.opacity='0.5';}
+        else{errTxt.textContent='Could not send right now — please email chandarrathala9@gmail.com directly.';err.classList.add('show');}
+      });
+    })();
+
+    // Product modals
+    const CATS=[
+      {t:"Fresh Vegetables",img:"https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80",desc:"Field-fresh produce moved on temperature-controlled reefer routes — harvested, graded and at port within hours so it lands crisp.",years:14,clients:"320+",rating:4.9,ontime:"99.2%",ship:["Onions & potatoes","Tomatoes & chillies","Okra & green beans","Leafy greens"],dest:["Gulf / GCC","European Union","Southeast Asia","United Kingdom"]},
+      {t:"Fresh Fruits",img:"https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1200&q=80",desc:"Seasonal fruit at peak ripeness, cold-chain protected from orchard to shelf with full phytosanitary clearance.",years:14,clients:"410+",rating:4.9,ontime:"98.8%",ship:["Mango & banana","Citrus & grapes","Pomegranate","Seasonal exotics"],dest:["Gulf / GCC","European Union","Russia & CIS","United Kingdom"]},
+      {t:"Grains, Rice & Pulses",img:"https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1200&q=80",desc:"Bulk staples sourced from audited mills, lab-tested for moisture and purity, and shipped in bulk or retail packs.",years:16,clients:"540+",rating:4.8,ontime:"99.0%",ship:["Basmati & non-basmati rice","Wheat & maize","Lentils & chickpeas","Sugar & flour"],dest:["West Africa","Gulf / GCC","European Union","Southeast Asia"]},
+      {t:"Packaged & Processed Foods",img:"https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1200&q=80",desc:"Shelf-stable foods with full label compliance, certificates of origin and FDA / import documentation handled end to end.",years:12,clients:"280+",rating:4.8,ontime:"99.3%",ship:["Snacks & confectionery","Sauces & condiments","Ready-to-eat meals","Canned & preserved"],dest:["United States","United Kingdom","Canada","Gulf / GCC"]},
+      {t:"Coffee, Tea & Spices",img:"https://images.unsplash.com/photo-1447279506476-3faec8071eee?auto=format&fit=crop&w=1200&q=80",desc:"Single-origin and blended lots, graded and moisture-controlled, with traceability from estate to buyer.",years:15,clients:"360+",rating:4.9,ontime:"99.1%",ship:["Turmeric & pepper","Cardamom & cumin","Black & green tea","Green & roasted coffee"],dest:["European Union","United States","Japan","Middle East"]},
+      {t:"Industrial Machinery",img:"https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80",desc:"Heavy and precision equipment crated, insured and routed with project-cargo expertise and full customs classification.",years:13,clients:"190+",rating:4.8,ontime:"98.6%",ship:["CNC & lathes","Pumps & compressors","Generators","Packaging lines"],dest:["West & East Africa","Middle East","Southeast Asia","South America"]},
+      {t:"Engineering Equipment",img:"https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=80",desc:"Fabricated and precision-engineered goods sourced from vetted workshops with QC inspection before dispatch.",years:13,clients:"210+",rating:4.8,ontime:"98.9%",ship:["Fabricated steel","Bearings & valves","Hand & power tools","Spare components"],dest:["Middle East","European Union","Africa","South Asia"]},
+      {t:"Automotive Parts",img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",desc:"OEM and aftermarket parts consolidated from multiple suppliers into single, documented, duty-optimised shipments.",years:11,clients:"240+",rating:4.7,ontime:"98.7%",ship:["Filters & brakes","Batteries & tyres","Lighting & electricals","Engine spares"],dest:["Africa","Middle East","Latin America","Caribbean"]},
+      {t:"Textiles & Apparel",img:"https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1200&q=80",desc:"Fabric, finished garments and home textiles with compliance, AQL inspection and private-label support.",years:16,clients:"470+",rating:4.9,ontime:"99.0%",ship:["Cotton & blended fabric","Ready-made garments","Home textiles","Yarn & trims"],dest:["United States","European Union","United Kingdom","Gulf / GCC"]},
+      {t:"Building Materials",img:"https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",desc:"Construction and finishing materials shipped in full-container loads with weight, fragility and stowage planned.",years:12,clients:"260+",rating:4.7,ontime:"98.5%",ship:["Tiles & sanitaryware","Cement & aggregates","Hardware & fittings","Glass & boards"],dest:["Gulf / GCC","Africa","South Asia","Caribbean"]},
+      {t:"Chemicals & Polymers",img:"https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",desc:"Industrial chemicals and raw polymers handled to IMDG / hazmat standards with full MSDS and permit documentation.",years:10,clients:"150+",rating:4.8,ontime:"99.1%",ship:["Industrial chemicals","Resins & polymers","Dyes & pigments","Solvents & additives"],dest:["Southeast Asia","European Union","Middle East","Africa"]},
+      {t:"Consumer Electronics",img:"https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1200&q=80",desc:"Accessories, appliances and components moved on secure, tracked lanes with anti-counterfeit and warranty paperwork.",years:9,clients:"170+",rating:4.7,ontime:"98.4%",ship:["Accessories & cables","Small appliances","Components & modules","Lighting"],dest:["Africa","Middle East","South Asia","Latin America"]}
+    ];
+    function starStr(r){const f=Math.round(r);return"★".repeat(f)+"☆".repeat(5-f);}
+    const overlay=document.getElementById('catModal');
+    const setTxt=(id,v)=>{document.getElementById(id).textContent=v;};
+    const setList=(id,arr)=>{document.getElementById(id).innerHTML=arr.map(x=>"<li>"+x+"</li>").join("");};
+    function openCat(i){const c=CATS[i];if(!c)return;const img=document.getElementById('mImg');img.src=c.img;img.alt=c.t;setTxt('mTitle',c.t);setTxt('mStars',starStr(c.rating));setTxt('mRv',c.rating.toFixed(1)+" / 5");setTxt('mRc',"· based on "+c.clients+" happy clients");setTxt('mDesc',c.desc);document.getElementById('mYears').innerHTML=c.years+"<span>yr</span>";document.getElementById('mClients').innerHTML=c.clients;document.getElementById('mRating').innerHTML=c.rating.toFixed(1)+"<span>★</span>";document.getElementById('mOnTime').innerHTML=c.ontime;setList('mShip',c.ship);setList('mDest',c.dest);overlay.classList.add('open');document.body.style.overflow='hidden';document.getElementById('mClose').focus();}
+    function closeCat(){overlay.classList.remove('open');document.body.style.overflow='';}
+    document.querySelectorAll('.gallery .tile').forEach((tile,i)=>{tile.addEventListener('click',()=>openCat(i));tile.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCat(i);}});});
+    document.getElementById('mClose').addEventListener('click',closeCat);
+    overlay.addEventListener('click',e=>{if(e.target===overlay)closeCat();});
+    document.getElementById('mCta').addEventListener('click',closeCat);
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&overlay.classList.contains('open'))closeCat();});
+
+    // Scroll reveal
+    const io=new IntersectionObserver((entries)=>{entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:0.12,rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(Math.min(i,6)*60)+'ms';io.observe(el);});
+  </script>
+</body>
+</html>

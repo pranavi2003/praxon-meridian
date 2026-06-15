@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: praxon-meridian-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_SECURE
+        value: "false"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: NOTIFY_EMAIL
+        value: chandarrathala9@gmail.com
+      - key: ALLOWED_ORIGINS
+        sync: false
+    disk:
+      name: enquiries-db
+      mountPath: /data
+      sizeGB: 1
